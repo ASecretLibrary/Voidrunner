@@ -1,8 +1,8 @@
-# Voidrunner
+# Sleepless Space
 
 🔑 **Want to play?** The test is free: [get your key on Discord](#get-a-key)
 
-<img alt="Voidrunner: a fight in the Silent Expanse, with the ship and its gear on the right" src="screenshots/v0.1.0/battle.jpg" />
+<img alt="Sleepless Space: a fight in the Silent Expanse, with the ship and its gear on the right" src="screenshots/v0.1.0/battle.jpg" />
 
 <table>
   <tr>
@@ -14,7 +14,8 @@
 An idle space game for Windows that lives in a small window while you do something else. Your ship fights on its own,
 sector after sector; you choose its gear, its drones and where it goes next.
 
-It's still in development: this is an early test, so things will change, the name too (Voidrunner is a working title).
+It's still in development: this is an early test, so things will change.
+The game was called Voidrunner until December 2026: version 0.1.0 still shows the old name, and so do its files.
 If all goes well, **it will be released on Steam in 2027**.
 
 **What's in it**
@@ -31,14 +32,14 @@ If all goes well, **it will be released on Steam in 2027**.
 ### Get a key
 
 1. Join our Discord: [Secret Library](https://discord.gg/kUBDMh4p3f)
-2. Go to **#get-key**, open a ticket and pick **Voidrunner**
+2. Go to **#get-key**, open a ticket and pick **Sleepless Space**
 3. The bot gives you a free key in the ticket
 
 One key per person, on up to 2 PCs. We never DM you first: keys only come from a ticket.
 
 ### Install
 
-1. Download **Voidrunner-Setup-X.Y.Z.exe** from the [latest release](https://github.com/ASecretLibrary/Voidrunner/releases/latest).
+1. Download **Voidrunner-Setup-X.Y.Z.exe** from the [latest release](https://github.com/ASecretLibrary/SleeplessSpace/releases/latest).
 2. Run it. If Windows says "Windows protected your PC", click **More info → Run anyway**: the test version is not signed yet.
 3. Paste your key and press **Play**.
 
