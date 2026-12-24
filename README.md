@@ -14,7 +14,8 @@
 An idle space game for Windows that lives in a small window while you do something else. Your ship fights on its own,
 sector after sector; you choose its gear, its drones and where it goes next.
 
-**This is an early test version.** Things will change, and what you tell us decides how.
+It's still in development: this is an early test, so things will change, the name too (Voidrunner is a working title).
+If all goes well, **it will be released on Steam in 2027**.
 
 **What's in it**
 
@@ -47,6 +48,7 @@ the game tells you when a new version is out.
 
 ### Found a bug, have an idea?
 
+We're very open to ideas, advice and anything else you want to share.
 Click the gear icon in the game, then **Report a bug** or **Share an idea**. You can also [write to us on Discord](https://discord.gg/kUBDMh4p3f).
 
 This repository only holds the downloads and release notes; the source code is private.
