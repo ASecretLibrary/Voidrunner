@@ -49,7 +49,8 @@ the game tells you when a new version is out.
 ### Found a bug, have an idea?
 
 We're very open to ideas, advice and anything else you want to share.
-Click the gear icon in the game, then **Report a bug** or **Share an idea**. You can also [write to us on Discord](https://discord.gg/kUBDMh4p3f).
+Click the gear icon in the game, then **Report a bug** or **Share an idea**. You can also [write to us on Discord](https://discord.gg/kUBDMh4p3f),
+or open a private ticket in **#tickets** if you need help or anything else.
 
 This repository only holds the downloads and release notes; the source code is private.
 
