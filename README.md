@@ -41,8 +41,9 @@ One key per person, on up to 2 PCs. We never DM you first: keys only come from a
 2. Run it. If Windows says "Windows protected your PC", click **More info → Run anyway**: the test version is not signed yet.
 3. Paste your key and press **Play**.
 
-If you'd rather not install anything, download the zip, unpack it and start `Voidrunner.exe`.
-To update, install the new version over the old one: your progress stays.
+New versions download and install by themselves the next time you start the game. Your progress stays.
+If you'd rather not install anything, download the zip, unpack it and start `Voidrunner.exe`. The zip doesn't update itself:
+the game tells you when a new version is out.
 
 ### Found a bug, have an idea?
 
@@ -55,4 +56,5 @@ This repository only holds the downloads and release notes; the source code is p
 The game runs on your PC and your progress stays there. It goes online only for these:
 
 - **Your key:** the key and a random ID for this PC go to our key service, to check the key and limit how many PCs use it. The game then runs for up to 3 days without internet.
+- **Updates:** it asks GitHub whether a new version is out, and installs only the ones signed by us.
 - **Feedback**, only when you send it: your message, your Discord name if you write it, the game and Windows version, your language, your level, power and stage, the same random PC ID and, for a bug, the latest errors of the game. Reports go to a private channel that only our staff can read.
