@@ -15,7 +15,7 @@ An idle space game for Windows that lives in a small window while you do somethi
 sector after sector; you choose its gear, its drones and where it goes next.
 
 It's still in development: this is an early test, so things will change.
-The game was called Voidrunner until December 2026: version 0.1.0 still shows the old name, and so do its files.
+The game was called Voidrunner until December 2026. Keys start with `SLEEP-` and need version 0.1.1 or later.
 If all goes well, **it will be released on Steam in 2027**.
 
 **What's in it**
@@ -39,12 +39,12 @@ One key per person, on up to 2 PCs. We never DM you first: keys only come from a
 
 ### Install
 
-1. Download **Voidrunner-Setup-X.Y.Z.exe** from the [latest release](https://github.com/ASecretLibrary/SleeplessSpace/releases/latest).
+1. Download **Sleepless-Space-Setup-X.Y.Z.exe** from the [latest release](https://github.com/ASecretLibrary/SleeplessSpace/releases/latest).
 2. Run it. If Windows says "Windows protected your PC", click **More info → Run anyway**: the test version is not signed yet.
 3. Paste your key and press **Play**.
 
 New versions download and install by themselves the next time you start the game. Your progress stays.
-If you'd rather not install anything, download the zip, unpack it and start `Voidrunner.exe`. The zip doesn't update itself:
+If you'd rather not install anything, download the zip, unpack it and start `Sleepless Space.exe`. The zip doesn't update itself:
 the game tells you when a new version is out.
 
 ### Found a bug, have an idea?
